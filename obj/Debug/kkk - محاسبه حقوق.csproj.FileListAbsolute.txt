@@ -1,0 +1,36 @@
+E:\MY PROJECT\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.exe.config
+E:\MY PROJECT\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.exe
+E:\MY PROJECT\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.pdb
+E:\MY PROJECT\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csprojAssemblyReference.cache
+E:\MY PROJECT\kkk - محاسبه حقوق\obj\Debug\kkk___محاسبه_حقوق.frmSalary.resources
+E:\MY PROJECT\kkk - محاسبه حقوق\obj\Debug\kkk___محاسبه_حقوق.Properties.Resources.resources
+E:\MY PROJECT\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csproj.GenerateResource.cache
+E:\MY PROJECT\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.exe
+E:\MY PROJECT\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.pdb
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.exe.config
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.exe
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.pdb
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.exe
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.pdb
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\mscorlib.dll
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\System.Net.Http.dll
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\System.Net.Http.xml
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\normidna.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\normnfc.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\normnfd.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\normnfkc.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\normnfkd.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csprojResolveAssemblyReference.cache
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk___محاسبه_حقوق.frmSalary.resources
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk___محاسبه_حقوق.Properties.Resources.resources
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csproj.GenerateResource.Cache
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.exe.config
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.exe
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\bin\Debug\kkk - محاسبه حقوق.pdb
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csprojAssemblyReference.cache
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk___محاسبه_حقوق.frmSalary.resources
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk___محاسبه_حقوق.Properties.Resources.resources
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csproj.GenerateResource.cache
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.csproj.CoreCompileInputs.cache
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.exe
+E:\کوشیار\c#\پیامی فرد\kkk - محاسبه حقوق\obj\Debug\kkk - محاسبه حقوق.pdb
